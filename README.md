@@ -4,7 +4,7 @@
 <p align="center"><strong>Seu estúdio de narração no Windows e no Mac.</strong><br>Transforme seus roteiros em áudio com sua conta ElevenLabs.</p>
 <p align="center"><a href="#instalação-no-windows"><strong>Instalar ou atualizar no Windows</strong></a> · <a href="#instalação-no-mac"><strong>Instalar no Mac</strong></a> · <a href="#como-criar-sua-chave-da-elevenlabs"><strong>Configurar a ElevenLabs</strong></a></p>
 
-> **Já tem o Vozera?** Para instalar a versão 0.9.4 pela primeira vez, feche o aplicativo e use o comando do seu sistema na mesma pasta da instalação anterior. Depois, as próximas atualizações poderão ser iniciadas pelo botão do aplicativo.
+> **Já tem o Vozera?** Para atualizar uma instalação antiga, feche o aplicativo e use o comando do seu sistema na mesma pasta da instalação anterior. Depois, as próximas atualizações poderão ser iniciadas pelo botão do aplicativo.
 
 ## Instalação no Windows
 
@@ -24,7 +24,7 @@ O comando baixa a versão mais recente disponível, inclusive versões beta, e v
 ## O que você pode fazer
 
 - Escolher suas vozes e modelos disponíveis na ElevenLabs e usar tags compatíveis.
-- Dividir roteiros longos em partes, ouvir o resultado e salvar cada parte ou o áudio completo.
+- Dividir roteiros longos em partes e baixar o áudio completo ou as partes das novas narrações, com indicador de progresso.
 - Juntar arquivos de áudio, consultar a biblioteca e dar um título às narrações.
 - Acompanhar o saldo, uma estimativa de duração e uma estimativa de consumo.
 - Usar o tutorial guiado e consultar o guia de tags sempre que precisar.
@@ -59,7 +59,7 @@ curl -fsSL https://raw.githubusercontent.com/djghuilbox-hub/vozera/main/instalar
 5. O FFmpeg é necessário para juntar áudios. Se não estiver instalado, o instalador usará o Homebrew. Se o Homebrew também não estiver instalado, acesse [brew.sh](https://brew.sh/), conclua a instalação e execute o comando novamente.
 6. Abra o atalho **Vozera** na Mesa ou o arquivo `Vozera.app` na pasta `Vozera/App`. Os áudios ficam em `Vozera/Narrações`.
 
-O comando executa o script público deste repositório: use-o somente se confiar na origem. Se preferir baixar o arquivo, consulte os [instaladores para Mac](https://github.com/djghuilbox-hub/vozera/releases/tag/v0.9.5-beta).
+O comando executa o script público deste repositório: use-o somente se confiar na origem. Se preferir baixar o arquivo, consulte os [instaladores para Mac](https://github.com/djghuilbox-hub/vozera/releases/tag/v0.9.6-beta).
 
 O aplicativo para Mac **não possui assinatura de desenvolvedor nem notarização da Apple**. O macOS pode bloquear sua abertura: confira o aviso em **Ajustes do Sistema → Privacidade e Segurança** e, se confiar no arquivo, use a opção oferecida pelo sistema para abri-lo. As duas arquiteturas foram compiladas e testadas automaticamente no macOS 15; a instalação e o uso ainda precisam ser conferidos em Macs reais.
 
@@ -69,7 +69,7 @@ Os canais do Vozera são locais: eles organizam suas narrações, mas não se co
 
 Nas narrações recentes ou na Biblioteca, clique em **Ver roteiro** para conferir o texto e as informações da geração. Para editar e usar o roteiro novamente, clique em **Abrir no Estúdio**. Alguns registros antigos não guardaram o texto ou os identificadores de voz e modelo; nesses casos, confira ou escolha as opções antes de gerar.
 
-Cada nova geração com canal selecionado é salva dentro da pasta desse canal, em uma pasta própria com o MP3 e o roteiro TXT. Ao baixar uma narração vinculada pela biblioteca, a cópia também é organizada na pasta do canal e da narração, com o roteiro quando ele estiver disponível. Sem canal, a pasta é criada diretamente em Narrações. Os arquivos anteriores continuam nos locais onde foram salvos.
+Cada nova geração com canal selecionado é salva dentro da pasta desse canal, em uma pasta própria com o MP3 e o roteiro TXT. Ao baixar uma narração vinculada pela biblioteca, a cópia também é organizada na pasta do canal e da narração, com o roteiro quando ele estiver disponível. Sem canal, a pasta é criada diretamente em Narrações. Os arquivos anteriores continuam nos locais onde foram salvos. A partir da versão 0.9.6, as partes das novas narrações também ficam disponíveis na biblioteca. As partes de narrações mais antigas não podem ser recuperadas se não tiverem sido salvas.
 
 ## Tutorial e tags
 
@@ -85,7 +85,7 @@ No Windows, feche o Vozera e seu terminal e siga o mesmo comando da seção [Ins
 
 No Mac, feche o Vozera e seu terminal e siga o mesmo comando da seção [Instalação no Mac](#instalação-no-mac). Escolha o mesmo local da instalação anterior.
 
-O instalador cria e confere uma cópia dos dados locais antes de substituir o aplicativo; se ela falhar, interrompe a instalação. A biblioteca e a chave continuam salvas no computador. Áudios exportados fora da biblioteca e a chave no Keychain do Mac não fazem parte dessa cópia; o instalador não os modifica. A partir da versão 0.9.4, clique em **Atualizar** no aplicativo para abrir o terminal e iniciar a instalação. Salve e limpe os rascunhos e as partes antes de atualizar; feche as abas antigas abertas por versões anteriores. Roteiros antigos que não foram guardados pela versão anterior podem não estar disponíveis no histórico local.
+O instalador cria e confere uma cópia dos dados locais antes de substituir o aplicativo; se ela falhar, interrompe a instalação. A biblioteca e a chave continuam salvas no computador. Áudios exportados fora da biblioteca e a chave no Keychain do Mac não fazem parte dessa cópia; o instalador não os modifica. A partir da versão 0.9.4, clique em **Atualizar** no aplicativo para abrir o terminal e iniciar a instalação. Salve o trabalho que ainda não estiver na biblioteca; as narrações completas já salvas não precisam ter suas partes baixadas separadamente. Feche as abas antigas abertas por versões anteriores. Roteiros antigos que não foram guardados pela versão anterior podem não estar disponíveis no histórico local.
 
 ## Como criar sua chave da ElevenLabs
 
