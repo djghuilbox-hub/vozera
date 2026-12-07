@@ -1,4 +1,5 @@
 & {
+    try { $Host.UI.RawUI.WindowTitle = 'Vozera - Atualização' } catch {}
     $ErrorActionPreference = 'Stop'
     $ProgressPreference = 'SilentlyContinue'
     [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
