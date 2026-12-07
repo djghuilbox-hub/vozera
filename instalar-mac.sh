@@ -1,6 +1,7 @@
 #!/bin/bash
 # Vozera: instala a versão mais recente publicada para macOS.
 set -euo pipefail
+printf '\033]0;Vozera - Atualização\007'
 
 if [[ "$(uname -s)" != Darwin ]]; then
   echo 'Este instalador funciona somente no macOS.' >&2
